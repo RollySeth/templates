@@ -19,30 +19,24 @@ Every extra try costs extra credits.
 ## Beginner: swap yourself in with Genjutsu
 
 1. Download the 5-second sample clip (the woman in it is AI-made): [poppy-video-landscape-5s.mp4](poppy-video-landscape-5s.mp4)
-2. In Higgsfield, open **Genjutsu** and choose **Object Swap**.
+2. In Higgsfield, open **Genjutsu** and choose **Object Swap**. Don't use the motion option (it says "Motion reference" above the video): it makes a new scene, so the hair and colors can come out wrong.
 3. Add the sample clip as the video.
 4. Add your photos: first a clear face photo, then a full-body photo in the outfit you want. Only have one photo? That works too.
-5. Paste the prompt below that matches your photos, start with 480p, check the price and press Generate.
+5. Paste the beginner prompt below, start with 480p, check the price and press Generate.
 6. Play the result from start to end. Genjutsu sometimes adds words to the screen. If they are only at the very start or end, trim them off. If they cover you, run it again.
 7. When you like the test, run it again in 720p or 1080p. Each run is a new video, so small details can change.
 
-**Beginner prompt, for two photos (face, then full body)**
+**Beginner prompt, for everyone**
+
+Use it with one photo, two photos or a character sheet, for a man or a woman. There is nothing to fill in.
 
 ```
-Replace the woman in the video with the person in the reference images. The first image is their face: match the face, hair and skin tone exactly. The second image is their outfit and body shape: they wear exactly those clothes for the whole video. Keep everything else from the video the same: the giant red poppy and its green stem, the pale gray studio, the light, the lean around the stem, the head turn, the smile, the wave, the timing and the camera movement. The picture stays clean, with no text, captions or graphics on screen.
+Replace the woman in the video with the person in the reference images. All the reference images show the same one person, and only that one person appears in the video. The person may be a man or a woman: match their face, age, gender, skin tone, facial hair and body shape exactly as in the reference images. Their hair fully replaces the hair of the woman in the video: the same color, texture, length, parting and style as in the reference images, from the first frame to the last, and it moves the way that hair naturally moves. Their clothes fully replace the clothes of the woman in the video: the same garments, colors, sleeves, neckline, shoes and jewelry as in the reference images, for the whole video. Use only the person from the reference images and ignore the backgrounds. Keep everything else from the video the same: the giant red poppy, its green leaves and its green stem, the pale gray studio, the light, the colors, the lean around the stem, the head turn, the smile, the wave, the timing and the camera movement. The picture stays clean, with no text, captions or graphics on screen.
 ```
 
-**Only have a face photo?** Use this one instead.
+**Hair or clothes still wrong?** Add one sentence at the end in your own words, such as "Their hair is straight, black and chin length, and they wear a pink sleeveless top."
 
-```
-Replace the woman in the video with the person in the reference image. Match their face, hair and skin tone exactly. They wear a plain, elegant black outfit for the whole video. Keep everything else from the video the same: the giant red poppy and its green stem, the pale gray studio, the light, the lean around the stem, the head turn, the smile, the wave, the timing and the camera movement. The picture stays clean, with no text, captions or graphics on screen.
-```
-
-**Have one photo that shows your face and outfit?** Use this one.
-
-```
-Replace the woman in the video with the person in the reference image. Match their face, hair and skin tone exactly. They wear exactly the clothes from the reference image for the whole video. Use only the person from the image and ignore its background. Keep everything else from the video the same: the giant red poppy and its green stem, the pale gray studio, the light, the lean around the stem, the head turn, the smile, the wave, the timing and the camera movement. The picture stays clean, with no text, captions or graphics on screen.
-```
+**The voice:** the "Hi!" in the clip is a woman's voice. If you want a different one, try **Change Voice** on your finished video.
 
 ### Which photo should I use?
 
@@ -50,7 +44,7 @@ Normal photos are enough. You don't need a character sheet.
 
 - One person, facing the camera, with nothing covering the face
 - Bright, even light and a plain background
-- Head to at least the knees if you want your outfit copied
+- Head to at least the knees, in the outfit you want. With only a face photo, Genjutsu has to guess the clothes.
 - The original photo, sharp, not a screenshot
 
 ### Optional: make a character sheet
@@ -67,11 +61,8 @@ Character sheet of the person in the attached photos. Three views side by side o
 ```
 
 5. Compare the face with your real photo. If it doesn't look like you, run it again, because the video copies any mistake. The body views have no head on purpose, so there is only one face to copy.
-6. In Genjutsu, add the sheet as your only picture and paste this prompt.
+6. In Genjutsu, add the sheet as your only picture and use the same beginner prompt.
 
-```
-Replace the woman in the video with the person in the reference image. The reference image is a character sheet that shows the same person three times: their face, their outfit from the front and their outfit from the back. Match the face, hair and skin tone exactly. They wear exactly the outfit from the sheet for the whole video. Only one person appears in the video, and the gray background of the sheet is ignored. Keep everything else from the video the same: the giant red poppy and its green stem, the pale gray studio, the light, the lean around the stem, the head turn, the smile, the wave, the timing and the camera movement. The picture stays clean, with no text, captions or graphics on screen.
-```
 ---
 
 ## Intermediate: one photo, then one video
