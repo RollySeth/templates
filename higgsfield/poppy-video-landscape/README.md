@@ -19,7 +19,7 @@ Every extra try costs extra credits.
 ## Beginner: swap yourself in with Genjutsu
 
 1. Download the 5-second sample clip (the woman in it is AI-made): [poppy-video-landscape-5s.mp4](poppy-video-landscape-5s.mp4)
-2. In Higgsfield, open **Genjutsu** and choose **Object Swap**. Don't use the motion option (it says "Motion reference" above the video): it makes a new scene, so the hair and colors can come out wrong.
+2. In Higgsfield, open **Video** and pick **Higgsfield Genjutsu** as the model. Scroll to the top of the left panel and click **Objects swap**, next to "Motion transfer". Check that **Objects swap** is highlighted before every run. Motion transfer builds a new scene, so the hair, clothes and colors can come out wrong. (The video box says "Motion reference" in both modes. That is normal.)
 3. Add the sample clip as the video.
 4. Add your photos: first a clear face photo, then a full-body photo in the outfit you want. Only have one photo? That works too.
 5. Paste the beginner prompt below, start with 480p, check the price and press Generate.
