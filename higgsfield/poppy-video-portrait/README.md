@@ -8,7 +8,7 @@ Pick your level. Use only your own photos, or photos of someone who said yes.
 
 | Level | What you do | Credits (checked Dec 28, 2026) |
 |---|---|---|
-| Beginner | Swap yourself into Rolly's clip | Shown on the Generate button |
+| Beginner | Swap yourself into the sample clip | About 12 for a 480p test, 42 for 720p, 72 for 1080p |
 | Intermediate | Make your own photo, then bring it to life | About 97: photo 2, test video 15, 1080p 80 |
 | Advanced | Claude does the steps for you | About the same 97 |
 
@@ -18,22 +18,24 @@ Every extra try costs extra credits.
 
 ## Beginner: swap yourself in with Genjutsu
 
-1. Download Rolly's 5-second clip: [poppy-video-portrait-5s.mp4](poppy-video-portrait-5s.mp4)
+1. Download the 5-second sample clip (the woman in it is AI-made): [poppy-video-portrait-5s.mp4](poppy-video-portrait-5s.mp4)
 2. In Higgsfield, open **Genjutsu** and choose **Object Swap**.
-3. Add Rolly's clip as the video.
+3. Add the sample clip as the video.
 4. Add your photos: first a clear face photo, then a full-body photo in the outfit you want.
-5. Paste this prompt, choose 720p, check the price and press Generate.
+5. Paste this prompt, start with 480p, check the price and press Generate.
+6. Play the result from start to end. Genjutsu sometimes adds words to the screen. If they are only at the very start or end, trim them off. If they cover you, run it again.
+7. When you like the test, run it again in 720p or 1080p. Each run is a new video, so small details can change.
 
 **Beginner prompt**
 
 ```
-Replace the woman in the video with the person in the reference images. The first image is their face: match the face, hair and skin tone exactly. The second image is their outfit and body shape: they wear exactly those clothes for the whole video. Keep everything else from the video the same: the giant red poppy and its green stem, the pale gray studio, the light, the lean around the stem, the head turn, the smile, the wave, the timing and the camera movement.
+Replace the woman in the video with the person in the reference images. The first image is their face: match the face, hair and skin tone exactly. The second image is their outfit and body shape: they wear exactly those clothes for the whole video. Keep everything else from the video the same: the giant red poppy and its green stem, the pale gray studio, the light, the lean around the stem, the head turn, the smile, the wave, the timing and the camera movement. The picture stays clean, with no text, captions or graphics on screen.
 ```
 
 **Only have a face photo?** Use this one instead.
 
 ```
-Replace the woman in the video with the person in the reference image. Match their face, hair and skin tone exactly. They wear a plain, elegant black outfit for the whole video. Keep everything else from the video the same: the giant red poppy and its green stem, the pale gray studio, the light, the lean around the stem, the head turn, the smile, the wave, the timing and the camera movement.
+Replace the woman in the video with the person in the reference image. Match their face, hair and skin tone exactly. They wear a plain, elegant black outfit for the whole video. Keep everything else from the video the same: the giant red poppy and its green stem, the pale gray studio, the light, the lean around the stem, the head turn, the smile, the wave, the timing and the camera movement. The picture stays clean, with no text, captions or graphics on screen.
 ```
 
 ---
