@@ -1,0 +1,145 @@
+# Giant poppy video, portrait (9:16, 5 seconds)
+
+Put yourself in this video: [poppy-video-portrait-5s.mp4](poppy-video-portrait-5s.mp4)
+
+Pick your level. Use only your own photos, or photos of someone who said yes.
+
+**The best photo to use:** your face is large, sharp and evenly lit, looking at the camera, with no sunglasses, hat or filter.
+
+| Level | What you do | Credits (checked Dec 28, 2026) |
+|---|---|---|
+| Beginner | Swap yourself into Rolly's clip | Shown on the Generate button |
+| Intermediate | Make your own photo, then bring it to life | About 97: photo 2, test video 15, 1080p 80 |
+| Advanced | Claude does the steps for you | About the same 97 |
+
+Every extra try costs extra credits.
+
+---
+
+## Beginner: swap yourself in with Genjutsu
+
+1. Download Rolly's 5-second clip: [poppy-video-portrait-5s.mp4](poppy-video-portrait-5s.mp4)
+2. In Higgsfield, open **Genjutsu** and choose **Object Swap**.
+3. Add Rolly's clip as the video.
+4. Add your photos: first a clear face photo, then a full-body photo in the outfit you want.
+5. Paste this prompt, choose 720p, check the price and press Generate.
+
+**Beginner prompt**
+
+```
+Replace the woman in the video with the person in the reference images. The first image is their face: match the face, hair and skin tone exactly. The second image is their outfit and body shape: they wear exactly those clothes for the whole video. Keep everything else from the video the same: the giant red poppy and its green stem, the pale gray studio, the light, the lean around the stem, the head turn, the smile, the wave, the timing and the camera movement.
+```
+
+**Only have a face photo?** Use this one instead.
+
+```
+Replace the woman in the video with the person in the reference image. Match their face, hair and skin tone exactly. They wear a plain, elegant black outfit for the whole video. Keep everything else from the video the same: the giant red poppy and its green stem, the pale gray studio, the light, the lean around the stem, the head turn, the smile, the wave, the timing and the camera movement.
+```
+
+---
+
+## Intermediate: one photo, then one video
+
+### Step 1: make your photo
+
+- **Page:** Create Image
+- **Model:** Nano Banana Pro
+- **Settings:** 2K, 9:16
+- **Attach:** one clear face photo
+
+**Photo prompt**
+
+```
+A surreal high-fashion editorial photograph, premium and minimal. One gigantic red poppy seen from below, its huge cupped deep red petals filling the top third of the frame, with a broad ruffled green leaf collar underneath. One thick, smooth green stem comes straight down from the flower and out of the bottom of the frame, slightly left of center. The person in image 1 stands just behind the stem and leans out to the right of it, their upper body and head tilted in one long elegant diagonal line, looking around the stem into the camera. Their whole face is clear of the stem. One hand rests around the stem, the other arm is relaxed at their side. Keep exactly the face, face shape, eyes, nose, lips, skin tone and hair from image 1, and use only the head from it. Calm, confident expression with a soft closed-mouth smile and relaxed eyes. They wear a sleeveless black silk top with a high neck and loose black wide-leg trousers, plain, with no logos or writing. Framed from the flower down to the knees, with generous empty space around them. Pale warm gray seamless studio background, soft light from the upper left, natural soft shadows, real skin and fabric texture.
+```
+
+**Change the clothes:** rewrite only the sentence that starts with "They wear".
+
+Make the photo again until the face really looks like you. The video copies this photo, so don't move on with a face that is only close.
+
+### Step 2: bring your photo to life
+
+- **Page:** Create Video
+- **Model:** Seedance 2.5, Draft first
+- **Settings:** 5 seconds, 9:16, sound on
+- **Attach in this order:** your finished poppy photo, then your clear face photo
+- After pasting, check that @image1 and @image2 are highlighted. If one is not, delete it, type @ and pick the picture.
+
+**Video prompt**
+
+```
+[GOAL]
+Create a 5-second video in one unbroken shot. A fashion photograph comes to life like a premium hair commercial: a person leaning by a giant poppy spots us, lights up, waves and says hi. Joyful and elegant.
+
+[CHARACTER AND REFERENCES]
+@image1 is the finished photograph. The video opens on exactly this picture: the same person, clothes, pose, giant red poppy, green stem, studio and light. @image2 is a close photo of the same person's face. Match the face, eyes, skin tone and hair to it from the first frame to the last, and ignore its clothes and background.
+
+[SCENE]
+A quiet photo studio with a seamless pale warm gray background. One gigantic red poppy on a thick green stem. Soft light from the upper left, with a gentle light from the front that brightens the eyes. Only this one person is in the scene.
+
+[STAGE 1 | 0-2.5 SECONDS | LIGHTING UP]
+Camera: Still, exactly as in the photograph, filming in smooth, premium slow motion.
+Action: Leaning by the stem, they spot us like a good friend. Their head tips with a playful swing that moves their hair, their eyes stay relaxed and warm, and a real smile grows into a laugh. One hand stays on the stem. The free hand sweeps up into a lively, open wave beside the shoulder, clear of the face.
+End transition: The hand is still waving. No cut.
+
+[STAGE 2 | 2.5-3.7 SECONDS | HI]
+Camera: The same shot goes on without a cut. The slow motion eases smoothly into natural speed.
+Action: Finishing the wave, they say to us, bright and warm: {Hi!}
+End transition: The hand is on its way down as the view starts to widen. No cut.
+
+[STAGE 3 | 3.7-5 SECONDS | THE VIEW WIDENS]
+Camera: The same shot goes on without a cut, easing back smoothly by about one meter, so more of the giant poppy and the empty studio comes into view.
+Action: Still leaning by the stem, they keep smiling at us, blink naturally and settle their free arm at their side.
+
+[VISUAL STYLE]
+Photorealistic premium fashion film with the light and colors of the photograph. Real skin with natural texture, bright living eyes, moving hair and flowing fabric, natural motion blur, subtle film grain.
+
+[AUDIO]
+No music. No subtitles or captions. Dialogue language: American English. One spoken word, said one time in stage 2: {Hi!} <Quiet studio room tone, soft fabric rustle.>
+
+[MAINTAIN CONSISTENCY]
+One unbroken shot from the first frame to the last. The face, hair, skin tone and clothes stay the same throughout. One hand stays on the stem. The giant poppy is in view in every frame. Two hands with five fingers each.
+```
+
+When you like the draft, press the button on that draft that makes it in full quality. Don't run the prompt again, because that makes a different video.
+
+---
+
+## Advanced: let Claude make it with the Higgsfield connector
+
+### Connect it once
+
+1. In Claude, open **Settings**, then **Connectors**, then **Add custom connector**.
+2. Name it Higgsfield and paste this address: `https://mcp.higgsfield.ai/mcp`
+3. Click **Connect** and sign in to Higgsfield. Higgsfield says you need a paid plan.
+4. In a new chat, click the **+**, open **Connectors** and turn Higgsfield on.
+
+### Paste this into Claude
+
+Attach your clear face photo to the same message.
+
+**Claude prompt**
+
+````
+Use my Higgsfield connector to make a 5-second video of me with a giant red poppy. The attached photo is me. If you can't use the attached photo directly, open the Higgsfield upload box for me.
+
+My choices:
+- Shape: 9:16
+- Outfit: sleeveless black silk top with a high neck and loose black wide-leg trousers
+- What I say: Hi!
+
+Rules: Tell me the credit cost and wait for my yes before every paid step. Make one result at a time. Show me each result and wait until I approve it before moving on. If my face doesn't look like me, say so and suggest one fix.
+
+Step 1, the photo. Model: Nano Banana Pro, 2K, in my shape, with my face photo as the reference image. Use this prompt, with my outfit:
+"A surreal high-fashion editorial photograph, premium and minimal. One gigantic red poppy seen from below, its huge cupped deep red petals filling the top third of the frame, with a broad ruffled green leaf collar underneath. One thick, smooth green stem comes straight down from the flower and out of the bottom of the frame, slightly left of center. The person in image 1 stands just behind the stem and leans out to the right of it, their upper body and head tilted in one long elegant diagonal line, looking around the stem into the camera. Their whole face is clear of the stem. One hand rests around the stem, the other arm is relaxed at their side. Keep exactly the face, face shape, eyes, nose, lips, skin tone and hair from image 1, and use only the head from it. Calm, confident expression with a soft closed-mouth smile and relaxed eyes. They wear [my outfit], plain, with no logos or writing. Framed from the flower down to the knees, with generous empty space around them. Pale warm gray seamless studio background, soft light from the upper left, natural soft shadows, real skin and fabric texture."
+
+Step 2, the test video. Model: Seedance 2.5, omni reference mode, 5 seconds, 480p draft, sound on, in my shape. Use the approved photo as the start image and my face photo as an image reference. Write the prompt as one unbroken shot:
+- 0 to 2.5 seconds: the camera is still, in smooth slow motion. Leaning by the stem, I spot a good friend, my head tips with a playful swing that moves my hair, my eyes stay relaxed and warm, and a real smile grows into a laugh. One hand stays on the stem and my free hand sweeps up into a lively wave, clear of my face.
+- 2.5 to 3.7 seconds: the slow motion eases into natural speed and I say my line one time, bright and warm.
+- 3.7 to 5 seconds: the camera eases back about one meter to show more of the giant poppy and the empty studio, while I keep smiling and blink naturally.
+Keep my face, hair, skin tone and clothes the same from the first frame to the last. Photorealistic premium fashion film. No music and no captions.
+
+Step 3, the final. When I approve the test video, finish that exact draft in 1080p. Do not generate a new take. Then give me the download link.
+````
+
+Change only the three lines under "My choices". Keep what you say to one or two words, because there is just over a second for it.
