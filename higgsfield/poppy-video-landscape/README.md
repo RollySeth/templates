@@ -21,12 +21,12 @@ Every extra try costs extra credits.
 1. Download the 5-second sample clip (the woman in it is AI-made): [poppy-video-landscape-5s.mp4](poppy-video-landscape-5s.mp4)
 2. In Higgsfield, open **Genjutsu** and choose **Object Swap**.
 3. Add the sample clip as the video.
-4. Add your photos: first a clear face photo, then a full-body photo in the outfit you want.
-5. Paste this prompt, start with 480p, check the price and press Generate.
+4. Add your photos: first a clear face photo, then a full-body photo in the outfit you want. Only have one photo? That works too.
+5. Paste the prompt below that matches your photos, start with 480p, check the price and press Generate.
 6. Play the result from start to end. Genjutsu sometimes adds words to the screen. If they are only at the very start or end, trim them off. If they cover you, run it again.
 7. When you like the test, run it again in 720p or 1080p. Each run is a new video, so small details can change.
 
-**Beginner prompt**
+**Beginner prompt, for two photos (face, then full body)**
 
 ```
 Replace the woman in the video with the person in the reference images. The first image is their face: match the face, hair and skin tone exactly. The second image is their outfit and body shape: they wear exactly those clothes for the whole video. Keep everything else from the video the same: the giant red poppy and its green stem, the pale gray studio, the light, the lean around the stem, the head turn, the smile, the wave, the timing and the camera movement. The picture stays clean, with no text, captions or graphics on screen.
@@ -38,6 +38,40 @@ Replace the woman in the video with the person in the reference images. The firs
 Replace the woman in the video with the person in the reference image. Match their face, hair and skin tone exactly. They wear a plain, elegant black outfit for the whole video. Keep everything else from the video the same: the giant red poppy and its green stem, the pale gray studio, the light, the lean around the stem, the head turn, the smile, the wave, the timing and the camera movement. The picture stays clean, with no text, captions or graphics on screen.
 ```
 
+**Have one photo that shows your face and outfit?** Use this one.
+
+```
+Replace the woman in the video with the person in the reference image. Match their face, hair and skin tone exactly. They wear exactly the clothes from the reference image for the whole video. Use only the person from the image and ignore its background. Keep everything else from the video the same: the giant red poppy and its green stem, the pale gray studio, the light, the lean around the stem, the head turn, the smile, the wave, the timing and the camera movement. The picture stays clean, with no text, captions or graphics on screen.
+```
+
+### Which photo should I use?
+
+Normal photos are enough. You don't need a character sheet.
+
+- One person, facing the camera, with nothing covering the face
+- Bright, even light and a plain background
+- Head to at least the knees if you want your outfit copied
+- The original photo, sharp, not a screenshot
+
+### Optional: make a character sheet
+
+A character sheet is one picture that shows your face and your outfit from the front and back. Try it if your face or outfit keeps coming out wrong, or if you want to make several videos with the same look.
+
+1. In Higgsfield, open **Create Image** and choose **Nano Banana Pro**.
+2. Add two photos: first a clear face photo, then a full-body photo in the outfit you want.
+3. Choose 16:9 and 2K. It costs about 2 credits a picture.
+4. Paste this prompt and press Generate.
+
+```
+Character sheet of the person in the attached photos. Three views side by side on a plain mid-gray background. Left: a large close-up of the face, looking at the camera. Middle: the outfit from the front, from the neck down to the shoes, with the head out of the frame. Right: the outfit from the back, framed the same way. Match the person's face, hair, skin tone and body shape exactly as in the photos. Match the clothes, shoes and jewelry exactly as in the full-body photo. The same person in all three views, standing relaxed. Soft, even light. Natural skin with real texture. The background is empty and the picture has no writing.
+```
+
+5. Compare the face with your real photo. If it doesn't look like you, run it again, because the video copies any mistake. The body views have no head on purpose, so there is only one face to copy.
+6. In Genjutsu, add the sheet as your only picture and paste this prompt.
+
+```
+Replace the woman in the video with the person in the reference image. The reference image is a character sheet that shows the same person three times: their face, their outfit from the front and their outfit from the back. Match the face, hair and skin tone exactly. They wear exactly the outfit from the sheet for the whole video. Only one person appears in the video, and the gray background of the sheet is ignored. Keep everything else from the video the same: the giant red poppy and its green stem, the pale gray studio, the light, the lean around the stem, the head turn, the smile, the wave, the timing and the camera movement. The picture stays clean, with no text, captions or graphics on screen.
+```
 ---
 
 ## Intermediate: one photo, then one video
